@@ -7,6 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
+          react 프로젝트 만들기
           Edit <code>src/App.js</code> and save to reload.
         </p>
         <a
